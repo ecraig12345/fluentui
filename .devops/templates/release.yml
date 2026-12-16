@@ -349,6 +349,7 @@ extends:
                       yarn beachball publish \
                         --no-publish \
                         --config "$BEACHBALL_CONFIG" \
+                        -b "origin/$BRANCH_PATH" \
                         --message "release: applying package updates - $RELEASE_LABEL"
                       git fetch
                       git reset --hard "origin/$BRANCH_PATH"
